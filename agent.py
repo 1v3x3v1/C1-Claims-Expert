@@ -84,17 +84,18 @@ def analyze_claim(claim_text: str) -> dict:
             "next_steps": ["Manually review the claim."],
         }
 
-    prompt = f"""
+        prompt = f"""
 You are assisting a claims worker as a draft-review tool.
 
-Analyze the claim below and return a strict JSON object with exactly these keys:
+Analyze the claim below. Identify what information is missing and explain WHY it is legally or procedurally required.
+
+Return a strict JSON object with exactly these keys:
 - "status": one of "Complete", "Incomplete", or "NeedsReview"
-- "missing_info": an array of strings (missing items) or an empty array
+- "missing_info": an array of strings. Format each string as: "[Item] - Reason: [Why it is needed]"
 - "next_steps": an array of strings (actionable worker steps)
 
 Do not determine legal liability or insurance coverage.
 Do not invent information.
-Do not present draft guidance as verified expert advice.
 If the text is unclear or potentially unsafe to act on, use "NeedsReview".
 
 Claim text:
