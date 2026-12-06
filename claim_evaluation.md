@@ -1,5 +1,7 @@
-# CLAIM PROCESSING REPORT
-**Time:** 2026-12-06 08:03:15
+# CLAIM PROCESSING DRAFT (REQUIRES HUMAN REVIEW)
+**Time:** 2026-12-06 08:25:54
+
+> ⚠️ **Disclaimer:** This is an AI-generated draft. A qualified human adjuster must review this before any action is taken.
 
 ## 1. Original Claim Text
 ```text
@@ -10,11 +12,24 @@ I attached a photo of the damage.
 
 ```
 
-## 2. Expert Assessment
-**Status:** missing_information
+## 2. AI Assessment Draft
+**Status:** success
 
 ### Missing Information
-['Exact date of accident', 'Exact time of accident', 'Accident location (address or city)', 'Other driver’s name and contact information', 'Other driver’s insurance company and policy number', 'Police report number or confirmation that a report was filed', 'Your vehicle identification number (VIN) and make/model/year', 'Your driver’s license number', 'Signed claim form or statement', 'Proof of ownership (title or registration)', 'Any medical injury details and related documents (if applicable)']
+- Exact date of accident
+- Accident location
+- Other driver’s name
+- Other driver’s insurance policy number
+- Police report or incident number
+- Signed repair estimate
+- Proof of vehicle ownership
 
-### Recommended Next Steps for Worker
-['Gather the missing information listed above', 'Obtain a copy of the police report (if filed) and note the report number', 'Collect the other driver’s insurance details and contact information', 'Provide your vehicle’s VIN, make, model, year, and driver’s license number', 'Complete and sign the auto claim form provided by your insurer', 'Submit the repair estimate ($1,500) along with photos of the damage', 'If there were any injuries, include medical reports and bills', 'Upload all documents to the claim portal or email them to the claims department', 'Contact your claims adjuster to confirm receipt and ask about any additional requirements']
+### Recommended Next Steps (Draft)
+1. Confirm the policy number (POL-998811) and insured name (John Doe) in the system
+2. Contact John Doe to request the exact date and location of the accident
+3. Ask John for the other driver’s name and insurance policy number
+4. Request a copy of the police report or incident number, if one was filed
+5. Obtain a signed, detailed repair estimate from the shop (including labor and parts breakdown)
+6. Collect proof of ownership for the vehicle (e.g., registration or title)
+7. Enter all gathered information into the claim form and submit for processing
+8. Notify John Doe of the expected timeline and any additional documentation that may be required
