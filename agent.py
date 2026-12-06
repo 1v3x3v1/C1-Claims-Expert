@@ -84,7 +84,7 @@ def analyze_claim(claim_text: str) -> dict:
             "next_steps": ["Manually review the claim."],
         }
 
-        prompt = f"""
+    prompt = f"""
 You are assisting a claims worker as a draft-review tool.
 
 Analyze the claim below. Identify what information is missing and explain WHY it is legally or procedurally required.
