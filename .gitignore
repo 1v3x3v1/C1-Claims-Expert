@@ -1,2 +1,6 @@
-claim_evaluation.md
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+claim_evaluation.md
+*.pdf

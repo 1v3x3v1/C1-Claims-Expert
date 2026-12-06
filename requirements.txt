@@ -1,1 +1,2 @@
-groq
+groq>=0.20,<1
+pytest>=8,<9
