@@ -13,8 +13,7 @@ load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
 
-# Interactive prompting belongs in main(), not module import, so tests and
-# non-interactive commands never attempt to read stdin.
+# Initialize client only if key exists
 client = Groq(api_key=GROQ_API_KEY) if GROQ_API_KEY else None
 
 VALID_STATUSES = {"Complete", "Incomplete", "NeedsReview", "Error"}
@@ -161,20 +160,7 @@ def write_report(claim_text: str, analysis: dict, path: Path) -> Path:
 def main() -> int:
     print("AI Claims Expert started.")
 
-    global GROQ_API_KEY, client
-
-    if not GROQ_API_KEY:
-        print("⚠️  No API key found in .env file.")
-        try:
-            import getpass
-            GROQ_API_KEY = getpass.getpass(
-                "Please paste your Groq API Key (input hidden): "
-            ).strip()
-        except (EOFError, OSError):
-            print("No API key provided; continuing in unavailable mode.")
-            GROQ_API_KEY = ""
-
-        client = Groq(api_key=GROQ_API_KEY) if GROQ_API_KEY else None
+    # No getpass prompt. If key is missing, client is already None and it will fallback.
 
     try:
         claim_text = read_claim(CLAIM_FILE)
