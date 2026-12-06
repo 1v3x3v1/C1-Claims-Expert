@@ -1,16 +1,1 @@
-# C1: The AI Claims Expert
-
-An LLM-assisted CLI prototype that converts unstructured claim text into draft missing-information checks and next steps for a worker.
-
-## Setup
-
-Set environment variables:
-
-- `GROQ_API_KEY`: Groq API key
-- `GROQ_MODEL`: model name
-- `CLAIM_FILE`: input text file
-- `REPORT_FILE`: generated Markdown report
-
-Example:
-```bash
-GROQ_API_KEY="your-key" CLAIM_FILE=sample_claim.txt REPORT_FILE=report.md python agent.py
+# C1: The AI Claims ExpertA local Python demo for converting unstructured claim text into draft missing-information checks and worker next steps.## Setup```bashpython -m pip install -r requirements.txtcp .env.example .env# Add your GROQ_API_KEY to .envpython agent.py
